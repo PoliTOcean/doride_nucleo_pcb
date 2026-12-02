@@ -4535,16 +4535,6 @@
 		)
 		(uuid "b2577ff5-bd52-4da5-95b4-935844fe2df8")
 	)
-	(text "GND"
-		(exclude_from_sim no)
-		(at 237.49 119.634 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "bbf166a8-94da-4f32-a6be-2ebcbff7c54d")
-	)
 	(text "PWM"
 		(exclude_from_sim no)
 		(at 237.744 147.828 0)
@@ -4557,7 +4547,7 @@
 	)
 	(text "PWM"
 		(exclude_from_sim no)
-		(at 237.744 112.268 0)
+		(at 237.998 120.142 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5072,6 +5062,16 @@
 			(type default)
 		)
 		(uuid "ff3c5b50-d971-4022-9a81-26c6acf3f002")
+	)
+	(label "GND"
+		(at 236.22 113.03 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "42b06738-45db-44c2-958c-c29867e6c12e")
 	)
 	(global_label "I2C1_SCL"
 		(shape bidirectional)
