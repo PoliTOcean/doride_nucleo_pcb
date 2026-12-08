@@ -1999,6 +1999,325 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "PoliTOcean:INA220AIDGST"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -22.8854 10.1854 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.143 1.143)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "INA220AIDGST"
+				(at -12.7254 -12.7254 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.143 1.143)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "PoliTOcean_SOP50P490X110-10N"
+				(at 0.762 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 0.508 0.508)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*SOP50P490X110-10N*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "INA220AIDGST_1_0"
+				(polyline
+					(pts
+						(xy -12.7 10.16) (xy -12.7 -10.16)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -12.7 -10.16) (xy 7.62 -10.16)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 10.16) (xy -12.7 10.16)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -10.16) (xy 7.62 10.16)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "INA220AIDGST_1_1"
+				(pin input line
+					(at 12.7 -7.62 180)
+					(length 5.08)
+					(name "A1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 12.7 -5.08 180)
+					(length 5.08)
+					(name "A0"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 15.24 270)
+					(length 5.08)
+					(name "NC"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 0 180)
+					(length 5.08)
+					(name "SDA"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input clock
+					(at 12.7 2.54 180)
+					(length 5.08)
+					(name "SCL"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 15.24 270)
+					(length 5.08)
+					(name "VS"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -17.78 -7.62 0)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -5.08 15.24 270)
+					(length 5.08)
+					(name "VBUS"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 -2.54 0)
+					(length 5.08)
+					(name "IN-"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 2.54 0)
+					(length 5.08)
+					(name "IN+"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "PoliTOcean:NUCLEO-L432KC-NO_PRINT"
 			(pin_names
 				(offset 1.016)
@@ -3098,286 +3417,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "PoliTOcean:TSR_1-2450E"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "PS"
-				(at -10.16 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Value" "TSR_1-2450E"
-				(at -10.16 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Footprint" "PoliTOcean:CONV_TSR_1-2450E"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MF" "Traco Power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "MAXIMUM_PACKAGE_HEIGHT" "10.2mm"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Package" "NON STANDARD-3 Traco Power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Price" "None"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Check_prices" "https://www.snapeda.com/parts/TSR%201-2450E/Traco+Power/view-part/?ref=eda"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "STANDARD" "Manufacturer Recommendations"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "PARTREV" "May 25, 2020"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "SnapEDA_Link" "https://www.snapeda.com/parts/TSR%201-2450E/Traco+Power/view-part/?ref=snap"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "MP" "TSR 1-2450E"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Description_1" "1 Amp POL converter, industrial, wide input range, pos.-pos. circuit, cost efficient, LM78 compatible, SIP-3"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Availability" "In Stock"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "MANUFACTURER" "Traco Power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(symbol "TSR_1-2450E_0_0"
-				(rectangle
-					(start -10.16 -5.08)
-					(end 10.16 5.08)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin input line
-					(at -15.24 2.54 0)
-					(length 5.08)
-					(name "+VIN"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 15.24 -2.54 180)
-					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-			)
-			(symbol "TSR_1-2450E_1_0"
-				(pin power_out line
-					(at 15.24 2.54 180)
-					(length 5.08)
-					(name "+VOUT"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "doride_lib:B6B-XH-A_LF__SN_"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -4041,145 +4080,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:+6V"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "+6V"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"+6V\""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "+6V_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "+6V_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:GND"
 			(power global)
 			(pin_numbers
@@ -4455,26 +4355,6 @@
 		)
 		(uuid "0df89752-b6fe-4725-8668-aed180d1ef20")
 	)
-	(text "GND"
-		(exclude_from_sim no)
-		(at 237.49 155.194 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "221c06b9-c641-4fd2-9094-45f6dfd17e5f")
-	)
-	(text "PWM"
-		(exclude_from_sim no)
-		(at 237.744 130.048 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "4d061095-718a-4d35-ba17-209606ed29d4")
-	)
 	(text "STEP"
 		(exclude_from_sim no)
 		(at 193.294 51.054 0)
@@ -4485,7 +4365,7 @@
 		)
 		(uuid "528aa0a0-5ae8-43dd-bb2d-e96182bfcbf5")
 	)
-	(text "Alimentazione: 12V e 6V diretti alla scheda"
+	(text "Alimentazione: 12V e 5V diretti alla scheda"
 		(exclude_from_sim no)
 		(at 46.736 161.29 0)
 		(effects
@@ -4504,16 +4384,6 @@
 			)
 		)
 		(uuid "6fbd9525-0f1d-406f-9331-3f0f3ed77fff")
-	)
-	(text "GND"
-		(exclude_from_sim no)
-		(at 237.49 137.414 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "961fa04f-e30a-477c-a61a-e6ec8dafd6cb")
 	)
 	(text "PINNA BOTTOM"
 		(exclude_from_sim no)
@@ -4537,16 +4407,6 @@
 	)
 	(text "PWM"
 		(exclude_from_sim no)
-		(at 237.744 147.828 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "c8eab39d-1556-498f-b7e4-233c90c72cf4")
-	)
-	(text "PWM"
-		(exclude_from_sim no)
 		(at 237.998 120.142 0)
 		(effects
 			(font
@@ -4554,18 +4414,6 @@
 			)
 		)
 		(uuid "ed35c1e6-0b79-4a7a-8e88-560593e4dc28")
-	)
-	(junction
-		(at 229.87 135.89)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "049992ea-83be-447e-a4aa-87807dd58d3f")
-	)
-	(junction
-		(at 229.87 153.67)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1c3436fc-70d3-4e77-8344-66ef48660c58")
 	)
 	(junction
 		(at 156.21 109.22)
@@ -4725,16 +4573,6 @@
 	)
 	(wire
 		(pts
-			(xy 234.95 133.35) (xy 234.95 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0288451b-486e-48a1-8074-b20d00ce0266")
-	)
-	(wire
-		(pts
 			(xy 234.95 113.03) (xy 241.3 113.03)
 		)
 		(stroke
@@ -4745,16 +4583,6 @@
 	)
 	(wire
 		(pts
-			(xy 222.25 151.13) (xy 234.95 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "12ea1272-254f-4281-88c9-f154d2a2c046")
-	)
-	(wire
-		(pts
 			(xy 110.49 53.34) (xy 116.84 53.34)
 		)
 		(stroke
@@ -4762,26 +4590,6 @@
 			(type default)
 		)
 		(uuid "1390404f-2fd2-41a3-99e1-5c843c802113")
-	)
-	(wire
-		(pts
-			(xy 234.95 148.59) (xy 247.65 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "24919bf6-8778-445a-a9e9-10266f66a040")
-	)
-	(wire
-		(pts
-			(xy 229.87 135.89) (xy 247.65 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "291b19b7-ee1e-4df4-9dca-7665f140c191")
 	)
 	(wire
 		(pts
@@ -4845,26 +4653,6 @@
 	)
 	(wire
 		(pts
-			(xy 222.25 153.67) (xy 229.87 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "421e0087-616c-4c26-83a1-dfc107c54f65")
-	)
-	(wire
-		(pts
-			(xy 222.25 133.35) (xy 234.95 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "771de10b-656a-42b0-bb79-14ddb92e421d")
-	)
-	(wire
-		(pts
 			(xy 110.49 50.8) (xy 113.03 50.8)
 		)
 		(stroke
@@ -4882,26 +4670,6 @@
 			(type default)
 		)
 		(uuid "86947ea7-d437-44e8-b961-96a950219250")
-	)
-	(wire
-		(pts
-			(xy 229.87 153.67) (xy 247.65 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8f815fea-c44a-40d0-b5c9-88cbed0ae53c")
-	)
-	(wire
-		(pts
-			(xy 234.95 151.13) (xy 234.95 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "943768f8-5ae5-45b8-b035-27c6facc63bd")
 	)
 	(wire
 		(pts
@@ -4945,16 +4713,6 @@
 	)
 	(wire
 		(pts
-			(xy 234.95 130.81) (xy 247.65 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c4694a3c-56a1-4140-8666-6ceb30e32eb3")
-	)
-	(wire
-		(pts
 			(xy 229.87 113.03) (xy 229.87 118.11)
 		)
 		(stroke
@@ -4972,16 +4730,6 @@
 			(type default)
 		)
 		(uuid "ca26a33d-76b3-4e3d-9408-bf097782c1a6")
-	)
-	(wire
-		(pts
-			(xy 229.87 130.81) (xy 229.87 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cafe38c9-bb45-462a-9cbf-93df240392ea")
 	)
 	(wire
 		(pts
@@ -5005,16 +4753,6 @@
 	)
 	(wire
 		(pts
-			(xy 222.25 135.89) (xy 229.87 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d15db04b-a20b-4861-94ea-f66967748f68")
-	)
-	(wire
-		(pts
 			(xy 113.03 43.18) (xy 113.03 50.8)
 		)
 		(stroke
@@ -5022,16 +4760,6 @@
 			(type default)
 		)
 		(uuid "d69174dc-e116-4d67-9a37-9579bccdfe84")
-	)
-	(wire
-		(pts
-			(xy 229.87 148.59) (xy 229.87 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ece16caf-a0a9-4be4-9c8b-c16a187dbcd1")
 	)
 	(wire
 		(pts
@@ -5313,6 +5041,30 @@
 			)
 		)
 	)
+	(global_label "TIM2_CH4"
+		(shape input)
+		(at 247.65 130.81 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4f325fa1-224f-4bef-8a24-699f8a3065ec")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 235.6539 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "USART1_CK"
 		(shape bidirectional)
 		(at 137.16 68.58 180)
@@ -5385,6 +5137,30 @@
 			)
 		)
 	)
+	(global_label "TIM2_CH2"
+		(shape input)
+		(at 247.65 148.59 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "612cd143-3af0-4bef-9dc8-b1a1ec879335")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 235.6539 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "I2C1_SCL"
 		(shape bidirectional)
 		(at 62.23 106.68 0)
@@ -5410,7 +5186,7 @@
 		)
 	)
 	(global_label "TIM2_CH2"
-		(shape input)
+		(shape output)
 		(at 177.8 60.96 0)
 		(fields_autoplaced yes)
 		(effects
@@ -5458,7 +5234,7 @@
 		)
 	)
 	(global_label "TIM2_CH1"
-		(shape input)
+		(shape output)
 		(at 177.8 63.5 0)
 		(fields_autoplaced yes)
 		(effects
@@ -5601,30 +5377,6 @@
 			)
 		)
 	)
-	(global_label "TIM2_CH4"
-		(shape input)
-		(at 207.01 153.67 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "b0bdcc08-3a35-47eb-974f-6749820e6d99")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 195.0139 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "B1_U1"
 		(shape input)
 		(at 236.22 95.25 180)
@@ -5638,30 +5390,6 @@
 		(uuid "b3211ed4-1304-4dfa-8da1-402a790a8d1a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 227.2477 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "TIM2_CH2"
-		(shape input)
-		(at 207.01 135.89 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "b9b3ea1f-0e68-4885-94df-de032cf6a0b6")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 195.0139 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5914,7 +5642,7 @@
 		)
 	)
 	(global_label "TIM2_CH4"
-		(shape input)
+		(shape output)
 		(at 177.8 58.42 0)
 		(fields_autoplaced yes)
 		(effects
@@ -6123,8 +5851,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+6V")
-		(at 247.65 133.35 90)
+		(lib_id "power:GND")
+		(at 247.65 153.67 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6133,9 +5861,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "148ffb67-7396-4057-8283-9114a5a95659")
-		(property "Reference" "#PWR030"
-			(at 251.46 133.35 0)
+		(uuid "1a2397db-071b-4916-abf9-d29c267c7cf9")
+		(property "Reference" "#PWR016"
+			(at 247.65 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6145,19 +5873,18 @@
 				)
 			)
 		)
-		(property "Value" "+6V"
-			(at 243.84 133.3499 90)
+		(property "Value" "GND"
+			(at 247.65 158.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 247.65 133.35 0)
+			(at 247.65 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6168,7 +5895,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 247.65 133.35 0)
+			(at 247.65 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6178,8 +5905,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+6V\""
-			(at 247.65 133.35 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 247.65 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6190,12 +5917,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "1a47ac2b-dc68-4a42-b37b-a4197c23c22d")
+			(uuid "4534c4ce-539a-4e39-bd0b-b7f9f6276029")
 		)
 		(instances
 			(project "DORIDE_motori"
 				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6"
-					(reference "#PWR030")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -6513,162 +6240,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 199.39 130.81 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2b08d9c1-75db-4f23-829d-cd85b87ef2a1")
-		(property "Reference" "#PWR016"
-			(at 199.39 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 196.596 127.508 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 199.39 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 199.39 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 199.39 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a0a10c95-79dd-46e8-ae92-9a0c0e6af37f")
-		)
-		(instances
-			(project "DORIDE_motori"
-				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6"
-					(reference "#PWR016")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 226.06 148.59 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2fcfb4bd-01a3-4ec2-acef-7998b8476364")
-		(property "Reference" "R8"
-			(at 226.06 144.272 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "560k"
-			(at 226.06 146.304 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 226.06 150.368 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 226.06 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 226.06 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2359e733-df26-45ab-9cc3-2d3591a7dcda")
-		)
-		(pin "2"
-			(uuid "5df2b253-1474-447e-8b1f-d92a93c0e379")
-		)
-		(instances
-			(project "DORIDE_motori"
-				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6"
-					(reference "R8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "PoliTOcean:B3B-XH-A")
 		(at 255.27 133.35 0)
 		(unit 1)
@@ -6943,7 +6514,7 @@
 				)
 			)
 		)
-		(property "Funzione" "6-VAL"
+		(property "Funzione" "5-VAL"
 			(at 53.086 184.15 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6980,8 +6551,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Isolator:4N35")
-		(at 214.63 151.13 0)
+		(lib_id "power:+5V")
+		(at 247.65 133.35 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6990,43 +6561,20 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "3efbef4b-6961-4c7d-879d-9b7c09c7835f")
-		(property "Reference" "U6"
-			(at 214.63 142.24 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "4N35"
-			(at 214.63 144.78 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_DIP:DIP-6_W7.62mm"
-			(at 209.55 156.21 0)
+		(uuid "3700b196-a18c-42ce-90ef-06089996b467")
+		(property "Reference" "#PWR03"
+			(at 251.46 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
-					(italic yes)
 				)
-				(justify left)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/81181/4n35.pdf"
-			(at 214.63 151.13 0)
-			(hide yes)
+		(property "Value" "+5V"
+			(at 243.84 133.3499 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7036,8 +6584,8 @@
 				(justify left)
 			)
 		)
-		(property "Description" "Optocoupler, Phototransistor Output, with Base Connection, Vce 70V, CTR 100%, Viso 5000V, DIP6"
-			(at 214.63 151.13 0)
+		(property "Footprint" ""
+			(at 247.65 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7047,28 +6595,35 @@
 				)
 			)
 		)
-		(pin "6"
-			(uuid "b7f84599-6d32-4f16-8985-590991f34aa3")
+		(property "Datasheet" ""
+			(at 247.65 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
-		(pin "2"
-			(uuid "a0807635-7fcd-4476-927c-7539a832efc9")
-		)
-		(pin "5"
-			(uuid "e23f9684-4950-45b0-8bb7-96e2b58cc98d")
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 247.65 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
-			(uuid "8199b637-4f45-4132-a644-c7e426c9fac3")
-		)
-		(pin "3"
-			(uuid "ba0d9bb3-5444-408a-bea5-d579aeac53d5")
-		)
-		(pin "4"
-			(uuid "08e47a54-4840-4506-ad8e-8593c66745e5")
+			(uuid "9c85ee5e-47aa-4ef1-a24d-bb40bdeff129")
 		)
 		(instances
 			(project "DORIDE_motori"
 				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6"
-					(reference "U6")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -7682,84 +7237,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 149.86 137.16 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "53799eed-4fd4-4f7f-88a6-1c6feccda979")
-		(property "Reference" "#PWR019"
-			(at 149.86 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 149.86 142.24 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 149.86 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 149.86 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 149.86 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8b553653-35e3-43fd-9657-e049b76eb44d")
-		)
-		(instances
-			(project "DORIDE_motori"
-				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6"
-					(reference "#PWR019")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+5V")
 		(at 63.5 168.91 0)
 		(unit 1)
@@ -7831,6 +7308,84 @@
 			(project "DORIDE_motori"
 				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6"
 					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 247.65 135.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "56700091-1fda-413a-9650-65a36adb99b9")
+		(property "Reference" "#PWR017"
+			(at 247.65 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 247.65 140.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 247.65 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 247.65 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 247.65 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4534c4ce-539a-4e39-bd0b-b7f9f6276029")
+		)
+		(instances
+			(project "DORIDE_motori"
+				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6"
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -8142,85 +7697,6 @@
 			(project "DORIDE_motori"
 				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6"
 					(reference "#PWR028")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 203.2 130.81 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "633f87ca-ead6-47fa-9a2d-05553fdd43b0")
-		(property "Reference" "R5"
-			(at 203.2 126.492 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "150"
-			(at 203.2 128.524 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 203.2 132.588 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 203.2 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 203.2 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "f2430475-7d76-4999-af0a-91004a4c5700")
-		)
-		(pin "1"
-			(uuid "3527ec22-ce77-4516-87fc-5256d9c1639e")
-		)
-		(instances
-			(project "DORIDE_motori"
-				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6"
-					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -8581,85 +8057,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 226.06 130.81 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "742157f3-cdff-428e-86c7-5282f28821b8")
-		(property "Reference" "R6"
-			(at 226.06 126.492 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "560k"
-			(at 226.06 128.524 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 226.06 132.588 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 226.06 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 226.06 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3b696a82-497a-4ad7-b2c8-11483b76f3d0")
-		)
-		(pin "2"
-			(uuid "9ff83302-3b1e-446b-b5df-e27eb0a2920c")
-		)
-		(instances
-			(project "DORIDE_motori"
-				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6"
-					(reference "R6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 63.5 182.88 270)
 		(unit 1)
@@ -8760,7 +8157,7 @@
 				)
 			)
 		)
-		(property "Value" "+6V"
+		(property "Value" "+5V"
 			(at 65.786 179.578 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9187,8 +8584,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+6V")
-		(at 247.65 151.13 90)
+		(lib_id "PoliTOcean:INA220AIDGST")
+		(at 127 147.32 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9197,42 +8594,40 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "95228d90-f00e-4746-84e9-4d22cb02c6db")
-		(property "Reference" "#PWR03"
-			(at 251.46 151.13 0)
+		(uuid "8eaaaa13-2b82-46b5-b2d7-78df476d5646")
+		(property "Reference" "U3"
+			(at 124.46 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.143 1.143)
+				)
+			)
+		)
+		(property "Value" "INA220AIDGST"
+			(at 124.46 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.143 1.143)
+				)
+			)
+		)
+		(property "Footprint" "PoliTOcean_SOP50P490X110-10N"
+			(at 127.762 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+6V"
-			(at 243.84 151.1299 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 247.65 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
+					(size 0.508 0.508)
 				)
 			)
 		)
 		(property "Datasheet" ""
-			(at 247.65 151.13 0)
+			(at 127 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9242,8 +8637,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+6V\""
-			(at 247.65 151.13 0)
+		(property "Description" ""
+			(at 127 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9252,14 +8647,41 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(pin "7"
+			(uuid "73a4785e-39bf-4660-abeb-8cb8580f34b2")
+		)
+		(pin "2"
+			(uuid "73379625-b480-4f67-a650-188f41b8c54e")
+		)
+		(pin "5"
+			(uuid "313450c5-9644-4c92-979a-9a3a97965f29")
+		)
+		(pin "8"
+			(uuid "86f3c7c8-3745-4352-8443-cd505fc6525d")
+		)
+		(pin "3"
+			(uuid "3e0d9068-cfcc-4ebd-a2d2-9e19e2c7977f")
+		)
+		(pin "4"
+			(uuid "585d8005-af5a-4cbe-b39d-17b4b5a0d3ea")
+		)
+		(pin "6"
+			(uuid "9a336a02-2c70-4d6f-b1db-12cc6393f073")
+		)
+		(pin "10"
+			(uuid "36aab812-168d-4081-ab2d-ff273cbe139e")
 		)
 		(pin "1"
-			(uuid "1a47ac2b-dc68-4a42-b37b-a4197c23c22e")
+			(uuid "e813bba5-8d28-4875-ac45-1f3be15f0c75")
+		)
+		(pin "9"
+			(uuid "29f73847-7347-4b31-b65b-9ea34ffa8ed2")
 		)
 		(instances
 			(project "DORIDE_motori"
 				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6"
-					(reference "#PWR03")
+					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -9342,234 +8764,6 @@
 			(project "DORIDE_motori"
 				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6"
 					(reference "C4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "PoliTOcean:TSR_1-2450E")
-		(at 134.62 134.62 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "96c596f8-2f40-40dd-9caf-ad00f70a06ed")
-		(property "Reference" "U3"
-			(at 134.62 124.46 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TSR_1-2450E"
-			(at 134.62 127 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "PoliTOcean:CONV_TSR_1-2450E"
-			(at 134.62 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Datasheet" ""
-			(at 134.62 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 134.62 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MF" "Traco Power"
-			(at 134.62 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" "10.2mm"
-			(at 134.62 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Package" "NON STANDARD-3 Traco Power"
-			(at 134.62 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Price" "None"
-			(at 134.62 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Check_prices" "https://www.snapeda.com/parts/TSR%201-2450E/Traco+Power/view-part/?ref=eda"
-			(at 134.62 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "STANDARD" "Manufacturer Recommendations"
-			(at 134.62 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "PARTREV" "May 25, 2020"
-			(at 134.62 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "SnapEDA_Link" "https://www.snapeda.com/parts/TSR%201-2450E/Traco+Power/view-part/?ref=snap"
-			(at 134.62 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MP" "TSR 1-2450E"
-			(at 134.62 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Description_1" "1 Amp POL converter, industrial, wide input range, pos.-pos. circuit, cost efficient, LM78 compatible, SIP-3"
-			(at 134.62 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Availability" "In Stock"
-			(at 134.62 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER" "Traco Power"
-			(at 134.62 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(pin "2"
-			(uuid "05db7468-e394-44e0-a31c-685207169a05")
-		)
-		(pin "1"
-			(uuid "e8cd725c-9b13-4d35-9772-260c7ec1ac3b")
-		)
-		(pin "3"
-			(uuid "9dd0c222-2b0a-46f0-b821-1633a7ba1b0a")
-		)
-		(instances
-			(project "DORIDE_motori"
-				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6"
-					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -10124,8 +9318,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 203.2 148.59 90)
+		(lib_id "power:+5V")
+		(at 247.65 151.13 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10133,9 +9327,11 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "c82ebf8e-799d-4262-9789-c5a13748ce17")
-		(property "Reference" "R7"
-			(at 203.2 144.272 90)
+		(fields_autoplaced yes)
+		(uuid "bdcf5c60-0669-4439-be89-c88ddeb63667")
+		(property "Reference" "#PWR011"
+			(at 251.46 151.13 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10144,18 +9340,19 @@
 				)
 			)
 		)
-		(property "Value" "150"
-			(at 203.2 146.304 90)
+		(property "Value" "+5V"
+			(at 243.84 151.1299 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 203.2 150.368 90)
+		(property "Footprint" ""
+			(at 247.65 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10166,7 +9363,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 203.2 148.59 0)
+			(at 247.65 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10176,8 +9373,8 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
-			(at 203.2 148.59 0)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 247.65 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10186,17 +9383,14 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "2"
-			(uuid "c8b4c67c-5cf7-4ca3-ad81-8ec0c660a18b")
 		)
 		(pin "1"
-			(uuid "c0fc78d7-a57f-4799-b20e-d271e61b5dcf")
+			(uuid "9c85ee5e-47aa-4ef1-a24d-bb40bdeff129")
 		)
 		(instances
 			(project "DORIDE_motori"
 				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6"
-					(reference "R7")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -10435,101 +9629,6 @@
 			(project "DORIDE_motori"
 				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6"
 					(reference "#PWR010")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Isolator:4N35")
-		(at 214.63 133.35 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d8281acd-1b20-4497-b8c5-10d3991940ea")
-		(property "Reference" "U5"
-			(at 214.63 124.46 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "4N35"
-			(at 214.63 127 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_DIP:DIP-6_W7.62mm"
-			(at 209.55 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/81181/4n35.pdf"
-			(at 214.63 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "Optocoupler, Phototransistor Output, with Base Connection, Vce 70V, CTR 100%, Viso 5000V, DIP6"
-			(at 214.63 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "6"
-			(uuid "a6ad4cdc-b9ca-4d8b-80cd-e3e17be589e6")
-		)
-		(pin "2"
-			(uuid "189039a0-4dcb-4986-a5b4-5fa236442436")
-		)
-		(pin "5"
-			(uuid "6579c76c-d843-4aff-8051-9bf7c2a4063f")
-		)
-		(pin "1"
-			(uuid "d1b19ea9-d73a-478e-8f1c-4238cf9c6d29")
-		)
-		(pin "3"
-			(uuid "c0343b4c-a2f6-4534-a832-3ae26d7bb9d2")
-		)
-		(pin "4"
-			(uuid "3521c33a-0ee0-4fb6-a30e-6236f4dff3ed")
-		)
-		(instances
-			(project "DORIDE_motori"
-				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6"
-					(reference "U5")
 					(unit 1)
 				)
 			)
@@ -10874,84 +9973,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+12V")
-		(at 119.38 132.08 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e988391a-d256-4077-9fc9-a5336d4e582f")
-		(property "Reference" "#PWR011"
-			(at 119.38 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+12V"
-			(at 119.38 127 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 119.38 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 119.38 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 119.38 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "dcc2752b-de52-4063-a4af-2aec10b7d913")
-		)
-		(instances
-			(project "DORIDE_motori"
-				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6"
-					(reference "#PWR011")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "PoliTOcean:B2B-XH-A_LF__SN_")
 		(at 241.3 113.03 0)
 		(unit 1)
@@ -11033,83 +10054,6 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 199.39 148.59 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f058ccab-c200-4e50-a46b-9252724ac00f")
-		(property "Reference" "#PWR017"
-			(at 199.39 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 196.596 145.288 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 199.39 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 199.39 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 199.39 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9b8371b0-403f-4505-b2ad-71d23e1e590c")
-		)
-		(instances
-			(project "DORIDE_motori"
-				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6"
-					(reference "#PWR017")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
 		(at 62.23 77.47 0)
 		(unit 1)
 		(body_style 1)
@@ -11181,84 +10125,6 @@
 			(project "DORIDE_motori"
 				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6"
 					(reference "#PWR021")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 149.86 132.08 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f6d9fe92-4be4-468d-b9d0-8b2dc90bbfda")
-		(property "Reference" "#PWR020"
-			(at 149.86 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 149.86 127 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 149.86 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 149.86 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 149.86 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2827976c-e768-4e27-b107-f6e88feb1824")
-		)
-		(instances
-			(project "DORIDE_motori"
-				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6"
-					(reference "#PWR020")
 					(unit 1)
 				)
 			)
