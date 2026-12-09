@@ -792,6 +792,22 @@
     [
       "1d8b6cbe-395c-4735-9191-262d66b68dd6",
       "DORIDE_motori"
+    ],
+    [
+      "56375f3e-67f5-4a1e-b35c-bee6b79a1d65",
+      "Alimentazione e misura"
+    ],
+    [
+      "352da131-43b5-4051-93ae-74417e2ee646",
+      "STM32 e debug"
+    ],
+    [
+      "982fa9a2-d6db-457a-a1d1-1c9b40367870",
+      "Motori e attuatori"
+    ],
+    [
+      "724e4990-3e11-4505-b149-2120349c6190",
+      "Comunicazioni"
     ]
   ],
   "text_variables": {},
