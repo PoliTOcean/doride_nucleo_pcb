@@ -3145,10 +3145,6 @@
 		)
 		(instances
 			(project "DORIDE_motori"
-				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6"
-					(reference "J7")
-					(unit 1)
-				)
 				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6/982fa9a2-d6db-457a-a1d1-1c9b40367870"
 					(reference "J7")
 					(unit 1)
@@ -3227,10 +3223,6 @@
 		)
 		(instances
 			(project "DORIDE_motori"
-				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6"
-					(reference "#PWR016")
-					(unit 1)
-				)
 				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6/982fa9a2-d6db-457a-a1d1-1c9b40367870"
 					(reference "#PWR016")
 					(unit 1)
@@ -3308,10 +3300,6 @@
 		)
 		(instances
 			(project "DORIDE_motori"
-				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6"
-					(reference "#PWR01")
-					(unit 1)
-				)
 				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6/982fa9a2-d6db-457a-a1d1-1c9b40367870"
 					(reference "#PWR01")
 					(unit 1)
@@ -3446,10 +3434,6 @@
 		)
 		(instances
 			(project "DORIDE_motori"
-				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6"
-					(reference "J9")
-					(unit 1)
-				)
 				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6/982fa9a2-d6db-457a-a1d1-1c9b40367870"
 					(reference "J9")
 					(unit 1)
@@ -3527,10 +3511,6 @@
 		)
 		(instances
 			(project "DORIDE_motori"
-				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6"
-					(reference "#PWR02")
-					(unit 1)
-				)
 				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6/982fa9a2-d6db-457a-a1d1-1c9b40367870"
 					(reference "#PWR02")
 					(unit 1)
@@ -3610,10 +3590,6 @@
 		)
 		(instances
 			(project "DORIDE_motori"
-				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6"
-					(reference "#PWR03")
-					(unit 1)
-				)
 				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6/982fa9a2-d6db-457a-a1d1-1c9b40367870"
 					(reference "#PWR03")
 					(unit 1)
@@ -3693,10 +3669,6 @@
 		)
 		(instances
 			(project "DORIDE_motori"
-				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6"
-					(reference "R3")
-					(unit 1)
-				)
 				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6/982fa9a2-d6db-457a-a1d1-1c9b40367870"
 					(reference "R3")
 					(unit 1)
@@ -3775,10 +3747,6 @@
 		)
 		(instances
 			(project "DORIDE_motori"
-				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6"
-					(reference "#PWR017")
-					(unit 1)
-				)
 				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6/982fa9a2-d6db-457a-a1d1-1c9b40367870"
 					(reference "#PWR017")
 					(unit 1)
@@ -4056,10 +4024,6 @@
 		)
 		(instances
 			(project "DORIDE_motori"
-				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6"
-					(reference "U1")
-					(unit 1)
-				)
 				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6/982fa9a2-d6db-457a-a1d1-1c9b40367870"
 					(reference "U1")
 					(unit 1)
@@ -4194,10 +4158,6 @@
 		)
 		(instances
 			(project "DORIDE_motori"
-				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6"
-					(reference "J10")
-					(unit 1)
-				)
 				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6/982fa9a2-d6db-457a-a1d1-1c9b40367870"
 					(reference "J10")
 					(unit 1)
@@ -4275,10 +4235,6 @@
 		)
 		(instances
 			(project "DORIDE_motori"
-				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6"
-					(reference "#PWR014")
-					(unit 1)
-				)
 				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6/982fa9a2-d6db-457a-a1d1-1c9b40367870"
 					(reference "#PWR014")
 					(unit 1)
@@ -4361,10 +4317,6 @@
 		)
 		(instances
 			(project "DORIDE_motori"
-				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6"
-					(reference "C4")
-					(unit 1)
-				)
 				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6/982fa9a2-d6db-457a-a1d1-1c9b40367870"
 					(reference "C4")
 					(unit 1)
@@ -4443,10 +4395,6 @@
 		)
 		(instances
 			(project "DORIDE_motori"
-				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6"
-					(reference "#PWR012")
-					(unit 1)
-				)
 				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6/982fa9a2-d6db-457a-a1d1-1c9b40367870"
 					(reference "#PWR012")
 					(unit 1)
@@ -4526,10 +4474,6 @@
 		)
 		(instances
 			(project "DORIDE_motori"
-				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6"
-					(reference "R4")
-					(unit 1)
-				)
 				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6/982fa9a2-d6db-457a-a1d1-1c9b40367870"
 					(reference "R4")
 					(unit 1)
@@ -4609,10 +4553,6 @@
 		)
 		(instances
 			(project "DORIDE_motori"
-				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6"
-					(reference "#PWR011")
-					(unit 1)
-				)
 				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6/982fa9a2-d6db-457a-a1d1-1c9b40367870"
 					(reference "#PWR011")
 					(unit 1)
@@ -4691,10 +4631,6 @@
 		)
 		(instances
 			(project "DORIDE_motori"
-				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6"
-					(reference "#PWR015")
-					(unit 1)
-				)
 				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6/982fa9a2-d6db-457a-a1d1-1c9b40367870"
 					(reference "#PWR015")
 					(unit 1)
@@ -4777,10 +4713,6 @@
 		)
 		(instances
 			(project "DORIDE_motori"
-				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6"
-					(reference "C1")
-					(unit 1)
-				)
 				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6/982fa9a2-d6db-457a-a1d1-1c9b40367870"
 					(reference "C1")
 					(unit 1)
@@ -4876,10 +4808,6 @@
 		)
 		(instances
 			(project "DORIDE_motori"
-				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6"
-					(reference "U4")
-					(unit 1)
-				)
 				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6/982fa9a2-d6db-457a-a1d1-1c9b40367870"
 					(reference "U4")
 					(unit 1)
@@ -4960,10 +4888,6 @@
 		)
 		(instances
 			(project "DORIDE_motori"
-				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6"
-					(reference "J8")
-					(unit 1)
-				)
 				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6/982fa9a2-d6db-457a-a1d1-1c9b40367870"
 					(reference "J8")
 					(unit 1)
@@ -5042,10 +4966,6 @@
 		)
 		(instances
 			(project "DORIDE_motori"
-				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6"
-					(reference "#PWR09")
-					(unit 1)
-				)
 				(path "/1d8b6cbe-395c-4735-9191-262d66b68dd6/982fa9a2-d6db-457a-a1d1-1c9b40367870"
 					(reference "#PWR09")
 					(unit 1)
